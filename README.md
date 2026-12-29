@@ -20,9 +20,9 @@ Neural Operators ──────────────▶ Transformers Vari
                      ┌────────────────┴────────────────┐
                      ▼                                 ▼
       Physics / Scientific Machine Learning    Reinforcement Learning
-                     │                                 │
-                     ▼                                 ▼
-            Physics Simulations                    Robotics
+                     │                                 
+                     ▼                                 
+            Physics Simulations                   
                                                  
  
 
